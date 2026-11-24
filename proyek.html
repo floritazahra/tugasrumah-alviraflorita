@@ -8,8 +8,14 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600&family=Poppins:wght@600;700&display=swap"
-    rel="stylesheet">
+    rel="stylesheet" media="print" onload="this.media='all'">
+
+  <noscript>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600&family=Poppins:wght@600;700&display=swap"
+      rel="stylesheet">
+  </noscript>
   <link rel="preconnect" href="https://api.github.com">
+  <link rel="preload" as="image" href="img/profil%20pertama.png" fetchpriority="high">
   <link rel="stylesheet" href="css/style.css">
   <script src="js/main.js" defer></script>
 </head>
@@ -68,7 +74,7 @@
         <p>Daftar ini diambil langsung dari GitHub setiap kali halaman dibuka.</p>
         <p id="status-repo"></p>
         <ul id="daftar-repo"></ul>
-         <button id="tombol-repo" class="tombol-kecil">Sembunyikan Repositori</button>
+        <button id="tombol-repo" class="tombol-kecil">Sembunyikan Repositori</button>
       </section>
 
       <!-- FAQ dengan details dan summary -->

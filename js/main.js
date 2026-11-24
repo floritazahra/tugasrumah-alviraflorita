@@ -83,9 +83,18 @@ function tampilkanProyek(data) {
     kartu.classList.add("kartu-proyek");
 
     const gambar = document.createElement("img");
+    gambar.width = item.width;
+    gambar.height = item.height;
     gambar.src = item.gambar;
     gambar.alt = item.alt;
+    gambar.decoding = "async";
 
+    if (item.judul === "Halaman Profil Pertama") {
+      gambar.loading = "eager";
+      gambar.fetchPriority = "high";
+    } else {
+      gambar.loading = "lazy";
+    }
     const judul = document.createElement("h3");
     judul.textContent = item.judul;
 
@@ -97,10 +106,10 @@ function tampilkanProyek(data) {
 
     kategori.classList.add("label");
 
-kartu.appendChild(gambar);
-kartu.appendChild(judul);
-kartu.appendChild(kategori);
-kartu.appendChild(deskripsi);
+    kartu.appendChild(gambar);
+    kartu.appendChild(judul);
+    kartu.appendChild(kategori);
+    kartu.appendChild(deskripsi);
 
     daftarProyek.appendChild(kartu);
   });

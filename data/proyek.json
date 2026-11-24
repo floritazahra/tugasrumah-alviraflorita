@@ -1,45 +1,56 @@
-
 [
   {
     "judul": "Halaman Profil Pertama",
     "kategori": "HTML",
-    "gambar": "img/profil pertama.png",
+    "gambar": "img/profil-pertama.webp",
     "alt": "Tangkapan layar halaman profil Meta Dwi Putri Lestari",
-    "deskripsi": "Halaman web pertama saya, dibuat dengan HTML dasar."
+    "deskripsi": "Halaman web pertama saya, dibuat dengan HTML dasar.",
+    "width": 836,
+    "height": 406
   },
   {
     "judul": "Form Kontak",
     "kategori": "HTML",
-    "gambar": "img/kontak.png",
+    "gambar": "img/kontak.webp",
     "alt": "Tangkapan layar form kontak berisi lima isian",
-    "deskripsi": "Form dengan label dan validasi bawaan browser."
+    "deskripsi": "Form dengan label dan validasi bawaan browser.",
+    "width": 836,
+    "height": 576
   },
   {
     "judul": "Tabel Jadwal Belajar",
     "kategori": "HTML",
-    "gambar": "img/jadwal.png",
+    "gambar": "img/jadwal.webp",
     "alt": "Tangkapan layar tabel jadwal belajar mandiri",
-    "deskripsi": "Jadwal belajar mingguan dengan thead dan tbody."
+    "deskripsi": "Jadwal belajar mingguan dengan thead dan tbody.",
+    "width": 813,
+    "height": 617
   },
   {
     "judul": "Portofolio Responsive",
     "kategori": "CSS",
-    "gambar": "img/Portofolio.png",
+    "gambar": "img/Portofolio.webp",
     "alt": "Tangkapan layar halaman portofolio",
-    "deskripsi": "Halaman portofolio yang responsif dengan CSS Flexbox."
+    "deskripsi": "Halaman portofolio yang responsif dengan CSS Flexbox.",
+    "width": 601,
+    "height": 691
   },
   {
     "judul": "Kalkulator Nilai Rapor",
     "kategori": "JavaScript",
-    "gambar": "img/Kalkulator.png",
+    "gambar": "img/Kalkulator.webp",
     "alt": "Tangkapan layar kalkulator nilai rapor",
-    "deskripsi": "Kalkulator sederhana untuk menghitung nilai rapor."
+    "deskripsi": "Kalkulator sederhana untuk menghitung nilai rapor.",
+    "width": 834,
+    "height": 815
   },
   {
     "judul": "Lima Soal Logika",
     "kategori": "JavaScript",
-    "gambar": "img/soal logika.png",
+    "gambar": "img/soal-logika.webp",
     "alt": "Tangkapan layar hasil uji lima soal logika",
-    "deskripsi": "Lima fungsi logika yang masing-masing diuji 3 masukan."
+    "deskripsi": "Lima fungsi logika yang masing-masing diuji 3 masukan.",
+    "width": 775,
+    "height": 840
   }
 ]

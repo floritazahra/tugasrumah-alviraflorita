@@ -373,11 +373,13 @@ body.gelap select {
 body.gelap #hitung-karakter {
   color: #F1FAEE;
 }
+
 /* Tombol ukuran kecil */
 .tombol-kecil {
   padding: 0.4rem 0.8rem;
   font-size: 0.8rem;
 }
+
 /* Menyembunyikan elemen */
 .tersembunyi {
   display: none;
